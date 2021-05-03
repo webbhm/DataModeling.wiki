@@ -2,9 +2,11 @@ My career in data modeling has spanned disciplines from aerospace (McDonnell-Dou
 
 The biggest influence on my thinking was a project to study efficacy across an entire research pipeline from discovery of new genetic material, through genomics and cloning, to field trials and production. This involved cleaning up data from disparate legacy systems into a standard format that supported a range of analytics and discovery.  This was done in a productive collaboration with a group which was using Business Process Modeling for developing new systems.
 
-The result was a standard template that captured:
-* Who
-* What
-* When
-* Where
-* How 
+
+
+## Design and Patterns
+Besides the traditional discipline of relational data modeling (Normalizing), the two big influences on my design philosophy have been [Peter Coad](https://github.com/futureag/blog/wiki/Peter-Coad)'s modeling patterns, and insights from [Business Process Modeling](https://github.com/futureag/blog/wiki/Business-Process-Modeling).  You will also find similarities with Data Warehouse star modeling.  All of these sources see the 'heart' of the model being an activity (something associated with a data).  Associated with this data are the 'who', 'what', 'where', 'when' (the date) and status of the activity.
+* Who is the participant](https://github.com/futureag/blog/wiki/Data-Model:-Participant) and/or the [subject](https://github.com/futureag/blog/wiki/Data-Model:-Subject).  The participant is the person or thing performing the event (taking a measurement), and the subject is what they are measuring.
+* What covers the type of activity being performed.
+* Where is the location of the activity
+* Status indicated if the activity finished successfully, failed, or was canceled.  Status often has more detailed parts such as a qualifier (why it failed), and optionally comments.
