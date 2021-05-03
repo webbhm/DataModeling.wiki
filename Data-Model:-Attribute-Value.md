@@ -1,5 +1,5 @@
 # Attribute Value & Units
-These are the measurements recorded
+These are the recorded measurements.
 We need standardized data, so there needs to be agreement on measurement units.  Without standardization, analytics get bogged down in data conversions.
 * Temperature should be Centigrade (to the nearest degree)
 * Dimensions should be millimeters (to the nearest mm)
