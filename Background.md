@@ -6,7 +6,7 @@ The biggest influence on my thinking was a project to study efficacy across an e
 
 ## Design and Patterns
 Besides the traditional discipline of relational data modeling (Normalizing), the two big influences on my design philosophy have been [Peter Coad](https://github.com/webbhm/DataModeling/wiki/Peter-Coad)'s modeling patterns, and insights from [Business Process Modeling](https://github.com/webbhm/DataModeling/wiki/Business-Process-Modeling).  You will also find similarities with Data Warehouse star modeling.  All of these sources see the 'heart' of the model being an activity (something associated with a data).  Associated with this data are the 'who', 'what', 'where', 'when' (the date) and status of the activity.
-* Who is the [participant](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Participant) and/or the [subject](https://github.com/futureag/blog/wiki/Data-Model:-Subject).  The participant is the person or thing performing the event (sensor taking a measurement), and the subject is what they are measuring (air, water, plant, etc.).
-* What covers the type of activity being performed.
+* Who is the [participant](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Participant) and/or the [subject](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Subject).  The participant is the person or thing performing the event (sensor taking a measurement), and the subject is what they are measuring (air, water, plant, etc.).
+* What crs the toveype of activity being performed.
 * Where is the location of the activity
 * Status indicates if the activity finished successfully, failed, or was canceled.  Status often has more detailed parts such as a qualifier (why it failed), and optionally comments.
