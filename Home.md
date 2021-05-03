@@ -15,3 +15,6 @@ Data is used by three main groups:
 This is the standard data pattern that is customized for particular data needs. It is flexible for many applications, and supports growth into new areas.
 
 ## [Data Structures](https://github.com/webbhm/DataModeling/wiki/Data_Structures) - physical data storage
+* Data Capture
+* Data Exchange
+* Reporting
