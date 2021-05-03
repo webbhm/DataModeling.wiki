@@ -1,4 +1,4 @@
-StAT (Standard Activity Template) was the name given to this design by a project manager at Monsanto.  This is a template pattern that is customized for individual projects, but serves as a 'common core' that gives data interoperability.  The naming came from standard BPM notation.
+StAT (Standard Activity Template) was the name given to this design by a project manager at Monsanto.  This is a template pattern that is customized for individual projects, but serves as a 'common core' that gives data interoperability.  The component names came from standard BPM notation.
 
 You will also find similarities with Data Warehouse star modeling.  All of these sources see the 'heart' of the model being an activity (something associated with a date).  Associated with this date (When) are the:
 * Who
