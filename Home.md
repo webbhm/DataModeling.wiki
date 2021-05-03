@@ -11,5 +11,7 @@ Data is used by three main groups:
 * Administration (how fast, how good)
 * Analytic (patterns and correlations)
 
-##  Activity Template
+##  [Activity Template](https://github.com/webbhm/DataModeling/wiki/StAT-Pattern)
 This is the standard data pattern that is customized for particular data needs. It is flexible for many applications, and supports growth into new areas.
+
+## [Data Structures](https://github.com/webbhm/DataModeling/wiki/Data_Structures) - physical data storage
