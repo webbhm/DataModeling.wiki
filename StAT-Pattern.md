@@ -13,15 +13,15 @@ You will also find similarities with Data Warehouse star modeling.  All of these
 * Status has three parts.  There is an overall summary status (In Process, Success, Failure, Canceled), and a custom qualifier (why it failed).  An optional comment is also a part of the status.
 ## Main Entities
 The main fields of the StAT pattern are:
-* [Activity Types](https://github.com/DataModeling/blog/wiki/Data-Model:-Activity-Type)
-* [Subject](https://github.com/DataModeling/blog/wiki/Data-Model:-Subject)
-* [Attribute](https://github.com/DataModeling/blog/wiki/Data-Model:-Attribute)
-* [Value](https://github.com/DataModeling/blog/wiki/Data-Model:-Value)
-* [Units](https://github.com/DataModeling/blog/wiki/Data-Model:-Attribute-Value)
-* [Participant](https://github.com/DataModeling/blog/wiki/Data-Model:-Participant)
-* [Location](https://github.com/DataModeling/blog/wiki/Data-Model:-Location)
-* [Status](https://github.com/DataModeling/blog/wiki/Data-Model:-Status)
-* [Protocol](https://github.com/DataModeling/blog/wiki/Data-Model:-Protocol) (Recipe)
+* [Activity Types](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Activity-Type)
+* [Subject](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Subject)
+* [Attribute](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Attribute)
+* [Value](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Value)
+* [Units](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Attribute-Value)
+* [Participant](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Participant)
+* [Location](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Location)
+* [Status](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Status)
+* [Protocol](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Protocol) (Recipe)
 
 ## Activity Type
 A business process model is normally used to identify the activities.  Each process step is an activity.
