@@ -1,5 +1,7 @@
 These pages are a collection of my ideas on data modeling, from the experience and philosophy behind the design, to practical implementation considerations.  This is a 'big picture' perspective of what is required for a corporate scale project.  Small 'citizen science' projects will need only a fraction of this, but good projects do tend to grow; so it is best to understand the full scope, and then trim off those parts that are not needed for the current project.  If you know your growth path, you know where and how to add parts as they become needed.
 
+These pages were originally created to document the MVP (Minimal Viable Product), a DIY hydroponic growth chamber, and were posted on the MIT OpenAg website (which no longer exists).  As such, they often reflect those needs which consisted of Environmental Observations (temperature, humidity), Agronomic Observations (leaf length, width, ...) and Agronomic Activities (planting, thinning, harvesting, ...).  There has been some re-working to reflect the more limited needs of water quality monitoring.
+
 ## [Background](https://github.com/webbhm/DataModeling/wiki/Background)
 
 ## Building for [Findability](https://github.com/webbhm/DataModeling/wiki/Findability)
