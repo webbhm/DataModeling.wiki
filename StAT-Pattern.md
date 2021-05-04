@@ -7,21 +7,21 @@ You will also find similarities with Data Warehouse star modeling.  All of these
 * Where
 * Status
 
-* Who is the [participant](https://github.com/futureag/blog/wiki/Data-Model:-Participant) and/or the [subject](https://github.com/futureag/blog/wiki/Data-Model:-Subject).  The participant is the person or thing performing the event (ie. taking a measurement), and the subject is what they are measuring.
+* Who is the [participant](https://github.com/DataModeling/blog/wiki/Data-Model:-Participant) and/or the [subject](https://github.com/DataModeling/blog/wiki/Data-Model:-Subject).  The participant is the person or thing performing the event (ie. taking a measurement), and the subject is what they are measuring.
 * What is the name of the activity being performed, the workflow step
 * Where is the location of the activity.  This may be a latitude and longitude, or the id of a plant, petri dish or machine.
 * Status has three parts.  There is an overall summary status (In Process, Success, Failure, Canceled), and a custom qualifier (why it failed).  An optional comment is also a part of the status.
 ## Main Entities
 The main fields of the StAT pattern are:
-* [Activity Types](https://github.com/futureag/blog/wiki/Data-Model:-Activity-Type)
-* [Subject](https://github.com/futureag/blog/wiki/Data-Model:-Subject)
-* [Attribute](https://github.com/futureag/blog/wiki/Data-Model:-Attribute)
-* [Value](https://github.com/futureag/blog/wiki/Data-Model:-Value)
-* [Units](https://github.com/futureag/blog/wiki/Data-Model:-Attribute-Value)
-* [Participant](https://github.com/futureag/blog/wiki/Data-Model:-Participant)
-* [Location](https://github.com/futureag/blog/wiki/Data-Model:-Location)
-* [Status](https://github.com/futureag/blog/wiki/Data-Model:-Status)
-* [Protocol](https://github.com/futureag/blog/wiki/Data-Model:-Protocol) (Recipe)
+* [Activity Types](https://github.com/DataModeling/blog/wiki/Data-Model:-Activity-Type)
+* [Subject](https://github.com/DataModeling/blog/wiki/Data-Model:-Subject)
+* [Attribute](https://github.com/DataModeling/blog/wiki/Data-Model:-Attribute)
+* [Value](https://github.com/DataModeling/blog/wiki/Data-Model:-Value)
+* [Units](https://github.com/DataModeling/blog/wiki/Data-Model:-Attribute-Value)
+* [Participant](https://github.com/DataModeling/blog/wiki/Data-Model:-Participant)
+* [Location](https://github.com/DataModeling/blog/wiki/Data-Model:-Location)
+* [Status](https://github.com/DataModeling/blog/wiki/Data-Model:-Status)
+* [Protocol](https://github.com/DataModeling/blog/wiki/Data-Model:-Protocol) (Recipe)
 
 ## Activity Type
 A business process model is normally used to identify the activities.  Each process step is an activity.
@@ -41,7 +41,7 @@ These are measurements about the plant, or parts of the plant.  These include he
 Location becomes tricky.  Simple observations are of a plant, using a plant id or possibly a pot id.  The difficulty comes when the observation is made on a sub-part of the plant (third leaf from the bottom, second fruit harvested).
 
 ## Participant
-![Participant](https://github.com/futureag/blog/blob/master/static/images/Participant.png)
+![Participant](https://github.com/DataModeling/blog/blob/master/static/images/Participant.png)
 ## Administrative
 ![Administrative](https://github.com/futureag/blog/blob/master/static/images/Admin.png)
 
