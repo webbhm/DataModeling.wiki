@@ -17,6 +17,9 @@ Data is used by three main groups:
 ##  [Activity Template](https://github.com/webbhm/DataModeling/wiki/StAT-Pattern): StAT Pattern
 This is the standard data pattern that is customized for particular data needs. It is flexible for many applications, and supports growth into new areas.
 
+## [Template Application](https://github.com/webbhm/DataModeling/wiki/Template-Application)
+One template, multiple uses
+
 ## [Data Structures](https://github.com/webbhm/DataModeling/wiki/Data_Structures) - physical data storage
 * Data Capture
 * Data Exchange
