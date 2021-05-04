@@ -16,7 +16,7 @@ The main fields of the StAT pattern are:
 * [Activity Types](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Activity-Type)
 * [Subject](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Subject)
 * [Attribute](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Attribute)
-* [Value](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Value)
+* [Value](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Attribute-Value)
 * [Units](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Attribute-Value)
 * [Participant](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Participant)
 * [Location](https://github.com/webbhm/DataModeling/wiki/Data-Model:-Location)
