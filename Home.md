@@ -27,3 +27,5 @@ One template, multiple uses
 
 ## [Meta-Data](https://github.com/webbhm/DataModeling/wiki/Data-Modeling:-MetaData)
 Data about data
+
+## [Smart Rock data exchange specification](https://github.com/webbhm/DataModeling/wiki/Smart-Rock:-Exchange) (draft)
