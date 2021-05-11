@@ -24,3 +24,6 @@ One template, multiple uses
 * Data Capture
 * Data Exchange
 * Reporting
+
+## [Meta-Data](https://github.com/webbhm/DataModeling/wiki/Data-Modeling:-MetaData)
+Data about data
