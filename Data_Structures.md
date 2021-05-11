@@ -21,3 +21,12 @@ This is the reporting system.  It will differ depending on whether it is a relat
 It is critical that every field of the StAT template is present as a minimum, along with any field expansions.
 
 This is usually the 'end of the road' for the data.  Focus is on meeting reporting needs.
+
+## Testing data structures
+The goal of data is analytics and reporting.  An exchange structure is validated by the ability to convert the data into a fully populated StAT reporting structure.  If this cannot be done, the exchange structure is does not work and must be modified.
+
+Exchange structures can have different hierarchies depending on which is most compact.  If a structure element is common to all data records, it can be moved to the metadata.
+* Subject, sensor, attribute - all attributes of the sensor apply to the same subject
+* Sensor, subject, attribute - one sensor is measuring multiple things
+
+
