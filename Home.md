@@ -25,6 +25,8 @@ One template, multiple uses
 * Data Exchange
 * Reporting
 
+## [Derived Data](https://github.com/webbhm/DataModeling/wiki/Data-Modeling:-Derived-Data)
+
 ## [Meta-Data](https://github.com/webbhm/DataModeling/wiki/Data-Modeling:-MetaData)
 Data about data
 
